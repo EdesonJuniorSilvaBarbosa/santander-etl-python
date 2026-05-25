@@ -1,61 +1,80 @@
-# Santander Dev Week 2023 - ETL com Python
+📊 Projeto ETL com Python — Santander Dev Week
+📌 Descrição
 
-Projeto desenvolvido como desafio prático utilizando o processo ETL
-(Extract, Transform, Load) com Python.
+Este projeto implementa um pipeline simples de ETL (Extract, Transform, Load) utilizando Python puro.
 
----
+O sistema permite cadastrar clientes via terminal, processar os dados automaticamente e gerar mensagens personalizadas armazenadas em um arquivo CSV.
 
-# Objetivo
+⚙️ Funcionalidades
+✔ Cadastro de clientes via terminal
+✔ Armazenamento de dados em arquivo CSV
+✔ Processamento automático (ETL)
+✔ Geração de mensagens personalizadas
+✔ Atualização automática do arquivo de saída
+✔ Exibição das mensagens no terminal
+🧠 Conceito de ETL
+📥 Extract (Extração)
 
-Automatizar o processamento de dados de clientes utilizando uma estrutura simples e eficiente.
+Leitura dos dados armazenados no arquivo clientes.csv.
 
----
+🔄 Transform (Transformação)
 
-# Tecnologias Utilizadas
+Criação de mensagens personalizadas para cada cliente.
 
-- Python
-- CSV
-- Git/GitHub
+Exemplo:
 
----
+"Olá Ana, aproveite nossas dicas exclusivas para melhorar sua vida financeira!"
 
-# Etapas do ETL
+📤 Load (Carga)
 
-## Extract
-Leitura dos dados dos clientes a partir de um arquivo CSV.
+Gravação das mensagens geradas no arquivo mensagens.csv.
 
-## Transform
-Transformação dos dados com geração de mensagens personalizadas para cada cliente.
+🖥️ Como executar
 
-## Load
-Criação de um novo arquivo CSV contendo os resultados processados.
+Execute o arquivo principal:
 
----
-
-# Estrutura do Projeto
-
-```bash
-clientes.csv
-etl.py
-README.md
-```
-
----
-
-# Como Executar
-
-```bash
 python etl.py
-```
+📋 Menu do sistema
+===== SISTEMA ETL =====
 
----
+1 - Adicionar cliente
+2 - Executar ETL manualmente
+3 - Exibir mensagens
+4 - Sair
+🔁 Fluxo de uso
+✔ Adicionar cliente
 
-# Resultado
+O cliente é salvo automaticamente no arquivo clientes.csv.
 
-O sistema gera automaticamente mensagens personalizadas para os clientes e salva em um novo arquivo CSV.
+✔ Processamento ETL
 
----
+As mensagens são geradas automaticamente e salvas em mensagens.csv.
 
-# Autor
+✔ Exibição
 
-Projeto desenvolvido para fins educacionais no módulo de ETL com Python.
+As mensagens podem ser visualizadas diretamente no terminal.
+
+📁 Estrutura do projeto
+santander-etl-python/
+│
+├── etl.py
+├── clientes.csv
+├── mensagens.csv
+└── README.md
+💡 Exemplo de saída
+✔ Cliente adicionado com sucesso!
+
+✔ ETL executado com sucesso!
+🚀 Melhorias implementadas
+Automação do processo ETL após cadastro de clientes
+Persistência de dados em CSV
+Sistema interativo via terminal
+Atualização dinâmica dos dados
+Geração de mensagens personalizadas
+👨‍💻 Autor
+
+Projeto desenvolvido como parte do bootcamp Santander Dev Week, com foco em aprendizado de ETL utilizando Python.
+
+📌 Conclusão
+
+Este projeto demonstra de forma prática como funciona um pipeline de dados (ETL), desde a entrada de informações até sua transformação e armazenamento estruturado.
